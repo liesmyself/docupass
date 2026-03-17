@@ -1,0 +1,33 @@
+<!-- pages/goals.html — Страница выбора цели -->
+<div class="page-enter" style="display:flex; flex-direction:column; min-height:100vh;">
+
+  <!-- Шапка -->
+  <div class="app-header">
+    <div class="header-logo">Docu<span class="brand-dot">Pass</span></div>
+    <div class="header-right">
+      <div class="user-chip">
+        <div class="user-avatar">?</div>
+        <span class="user-name-display">Пользователь</span>
+      </div>
+      <button class="btn-logout" onclick="App.doLogout()">Выйти</button>
+    </div>
+  </div>
+
+  <!-- Контент -->
+  <div class="main-content">
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumb">
+      <span onclick="App.showDashboard()">Учреждения</span>
+      <span class="sep">›</span>
+      <span class="current" id="bc-institution"></span>
+    </div>
+
+    <div class="section-title" id="goals-title">Цели</div>
+    <div class="section-sub">Что вы хотите сделать?</div>
+
+    <!-- Карточки целей (заполняются через JS) -->
+    <div class="cards-grid" id="goals-grid"></div>
+
+  </div>
+</div>

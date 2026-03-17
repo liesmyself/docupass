@@ -1,0 +1,33 @@
+<!-- pages/dashboard.html — Главная страница (выбор учреждения) -->
+<div class="page-enter" style="display:flex; flex-direction:column; min-height:100vh;">
+
+  <!-- Шапка -->
+  <div class="app-header">
+    <div class="header-logo">Docu<span class="brand-dot">Pass</span></div>
+    <div class="header-right">
+      <div class="user-chip">
+        <div class="user-avatar">?</div>
+        <span class="user-name-display">Пользователь</span>
+      </div>
+      <button class="btn-logout" onclick="App.doLogout()">Выйти</button>
+    </div>
+  </div>
+
+  <!-- Контент -->
+  <div class="main-content">
+
+    <!-- Приветственный блок -->
+    <div class="dashboard-hero">
+      <div class="hero-greeting">Личный кабинет</div>
+      <div class="hero-name" id="hero-name">Привет!</div>
+      <div class="hero-sub">Выберите учреждение, чтобы узнать, какие документы нужно собрать</div>
+    </div>
+
+    <div class="section-title">Выберите учреждение</div>
+    <div class="section-sub">Мы подскажем нужные документы и шаги</div>
+
+    <!-- Карточки учреждений (заполняются через JS) -->
+    <div class="cards-grid" id="institutions-grid"></div>
+
+  </div>
+</div>

@@ -1,0 +1,40 @@
+<!-- pages/login.html — Страница входа -->
+<div class="page-enter">
+  <div class="auth-wrap">
+
+    <!-- Левая брендовая панель -->
+    <div class="auth-brand">
+      <div class="brand-logo">Docu<span class="brand-dot">Pass</span></div>
+      <div class="brand-sub">Навигатор по документам</div>
+      <div class="brand-tagline">Знайте, что нужно,<br>прежде чем идти</div>
+      <div class="brand-desc">
+        Помогаем разобраться, какие документы собрать
+        и что сделать для получения любой госуслуги или справки.
+      </div>
+    </div>
+
+    <!-- Правая форма -->
+    <div class="auth-form-side">
+      <div class="auth-title">Добро пожаловать</div>
+      <div class="auth-sub">
+        Нет аккаунта?
+        <a onclick="App.showRegister()">Зарегистрироваться</a>
+      </div>
+
+      <div class="form-group">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" placeholder="you@example.com" autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="login-password">Пароль</label>
+        <input type="password" id="login-password" placeholder="Введите пароль" autocomplete="current-password">
+      </div>
+
+      <button class="btn btn-primary" onclick="App.doLogin()">Войти</button>
+
+      <div class="error-msg" id="login-error"></div>
+    </div>
+
+  </div>
+</div>
